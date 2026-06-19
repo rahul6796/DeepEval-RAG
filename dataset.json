@@ -1,0 +1,26 @@
+[
+    {
+        "question": "What conditions must a woman employee meet to qualify for maternity benefits, including work duration and employer obligations?",
+        "expected_answer": "A woman employee must have worked for at least 80 days in the preceding 12 months to qualify for maternity benefits. Employers are obligated to grant 26 weeks of maternity leave to eligible employees, cannot dismiss or discharge them during this leave, and must pay a medical bonus of Rs. 3,500. Additionally, employers must provide two nursing breaks until the child is 15 months old and a crèche facility if they employ 50 or more employees."
+    },
+    {
+        "question": "Employers must provide a crèche facility in establishments with 50+ employees, ensuring accessibility for nursing mothers.",
+        "expected_answer": "Employers are required to provide a crèche facility in every establishment that employs 50 or more employees, ensuring that nursing mothers have access to this support."
+    },
+    {
+        "question": "How does the Code on Wages, 2019 compare to previous wage laws in terms of worker rights and compliance?",
+        "expected_answer": "The Code on Wages, 2019, consolidates four previous wage-related laws, enhancing worker rights and compliance. It establishes universal minimum wages, ensuring timely payment and dignity for workers, while promoting gender equality in pay and recruitment. The Code simplifies compliance for employers by clearly defining wage periods and payment timelines, and mandates the maintenance of detailed records. Additionally, it enforces strict regulations on overtime pay and authorized deductions, thereby strengthening protections for employees compared to earlier laws. Overall, it aims to balance worker rights with employer compliance, fostering economic growth and workplace equity."
+    },
+    {
+        "question": "Imagine a future where the Code on Wages is universally adopted. How would this reshape worker rights and employer responsibilities?",
+        "expected_answer": "If the Code on Wages is universally adopted, it would significantly enhance worker rights by ensuring universal minimum wages, promoting gender equality in pay, and safeguarding timely wage payments. This would empower workers, particularly women, by fostering inclusive participation in the workforce. \n\nFor employers, the Code would streamline compliance by clearly outlining responsibilities, such as maintaining accurate wage records, adhering to prescribed wage periods, and ensuring fair treatment in wage deductions. Overall, this adoption would drive productivity, enhance workplace equity, and contribute to economic growth and employment generation."
+    },
+    {
+        "question": "What are the specific definitions of wages and employees in the Code on Wages, 2019?",
+        "expected_answer": "In the Code on Wages, 2019, \"wages\" are defined as all remuneration expressed in money or capable of being expressed in money, payable to an employee for their work, including basic pay, dearness allowance, and retaining allowance. However, it excludes bonuses, certain allowances (like house rent and conveyance), contributions to pension funds, and other specified payments.\n\nAn \"employee\" is defined as any person employed on wages by an establishment to perform various types of work (skilled, semi-skilled, unskilled, etc.), excluding apprentices and members of the Armed Forces."
+    },
+    {
+        "question": "How do the implications of the Code on Wages, 2019 for workers' rights compare to employer compliance requirements?",
+        "expected_answer": "The Code on Wages, 2019 enhances workers' rights by establishing universal minimum wages, ensuring timely payment, and promoting equal pay for equal work, particularly supporting women workers. In contrast, employer compliance requirements focus on adhering to these wage standards, avoiding gender discrimination, and ensuring timely wage payments within specified periods. While the Code aims to protect and empower workers, it simultaneously imposes obligations on employers to foster a fair and equitable workplace."
+    }
+]
